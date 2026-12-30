@@ -1,0 +1,70 @@
+/**
+ * PulseBoard Design Tokens
+ * Dark Neo-Brutalist Pastel Visual System
+ */
+:root {
+  /* Core Surfaces */
+  --bg-canvas: #181818;
+  --bg-dot: #2a2a2a;
+  --surface-dark: #222222;
+  --surface-elevated: #2b2b2b;
+  --border-color: #000000;
+
+  /* Ink Colors */
+  --ink-dark: #111111;
+  --ink-light: #f7f7f2;
+  --ink-muted: #b0b0a8;
+  --ink-card-muted: rgba(17, 17, 17, 0.72);
+
+  /* Pastel Card Accents */
+  --pastel-blue: #9ee7ff;     /* Task Completion / Pull */
+  --pastel-lime: #b9f66b;     /* Focus / Workout Time / Push */
+  --pastel-peach: #ffb894;    /* Free Time / Recovery / Legs */
+  --pastel-cream: #fff8dc;    /* Weekly Analytics / Charts */
+  --pastel-pink: #f792c2;     /* Primary CTA + / Active Tab */
+  --pastel-yellow: #ffe959;   /* Badges / Personal Bests / Core */
+  --pastel-lavender: #e0d4fc; /* Categories / Secondary Cards */
+
+  /* Typography */
+  --font-display: "Space Grotesk", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "0xProto", ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+  /* Borders & Hard Offset Shadows */
+  --border-w: 2px;
+  --border-w-thick: 3px;
+  --border: var(--border-w) solid var(--border-color);
+  --shadow-sm: 2px 2px 0px #000000;
+  --shadow-md: 4px 4px 0px #000000;
+  --shadow-lg: 6px 6px 0px #000000;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* Layout */
+  --shell-max-w: 480px;
+  --nav-height: 70px;
+  --tap-min: 44px;
+
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-nav: 40;
+  --z-modal: 80;
+  --z-toast: 100;
+
+  /* Transitions */
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur-med: 200ms;
+}
